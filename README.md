@@ -1,13 +1,13 @@
-# 📚 Library Management System
+# 📚 Welcome to Amara Sesay & Yusif Koroma Library Management System
 
 A backend system with full CRUD (Create, Read, Update, Delete) operations, built with **Flask** and **PostgreSQL**, as the Second Semester Project for the **Database Management System II (CS3123)** module at the **University of Makeni**.
 
 ## 👥 Team
 
-| Name | Student ID |
-|---|---|
-| Amara Sesay | 10519 |
-| Yusif Koroma | 10229 |
+| Name | Student ID |Roles & Responsibilities|
+|---|---|             |-----------------------|
+| Amara Sesay | 10519 |Develop the Backend|
+| Yusif Koroma | 10229 |Develop the frontend web|
 
 **Group:** One
 **Lecturer:** Engr. Amadu Wurie Bah
