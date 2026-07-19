@@ -5,12 +5,11 @@ A backend system with full CRUD (Create, Read, Update, Delete) operations, built
 ## 👥 Team
 
 | Name | Student ID |Roles & Responsibilities|
-|---|---|             |-----------------------|
+|---|---| |-----|
 | Amara Sesay | 10519 |Develop the Backend|
 | Yusif Koroma | 10229 |Develop the frontend web|
 
-**Group:** One
-**Lecturer:** Engr. Amadu Wurie Bah
+
 
 ## 📖 About the Project
 
