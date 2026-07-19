@@ -4,11 +4,12 @@ A backend system with full CRUD (Create, Read, Update, Delete) operations, built
 
 ## 👥 Team
 
-| Name | Student ID |Roles & Responsibilities|
-|---|---| |-----|
-| Amara Sesay | 10519 |Develop the Backend|
-| Yusif Koroma | 10229 |Develop the frontend web|
+## Team Members
 
+| Name | Student ID | Role & Responsibilities |
+|------|:----------:|-------------------------|
+| **Amara Sesay** | **10519** | Develop and maintain the backend, database integration, REST APIs, authentication, and server-side logic. |
+| **Yusif Koroma** | **10229** | Design and develop the frontend web interface, implement responsive layouts, and integrate the user interface with backend services. |
 
 
 ## 📖 About the Project
@@ -40,7 +41,7 @@ library_backend/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/library-management-system.git
+git clone https://github.com/AmaraSesay519/libraryMS.git
 cd library-management-system
 ```
 
@@ -125,4 +126,4 @@ All endpoints were tested using Postman, confirming correct status codes:
 
 ## 📄 License
 
-This project was developed for academic purposes as part of the CS3123 module at the University of Makeni.
+This project was developed for academic purposes as part of the CS3123 module for the second semester examination mini project.
