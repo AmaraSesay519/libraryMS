@@ -2,9 +2,8 @@
 
 A backend system with full CRUD (Create, Read, Update, Delete) operations, built with **Flask** and **PostgreSQL**, as the Second Semester Project for the **Database Management System II (CS3123)** module at the **University of Makeni**.
 
-## 👥 Team
 
-## Team Members
+## 👥  Team Members
 
 | Name | Student ID | Role & Responsibilities |
 |------|:----------:|-------------------------|
@@ -77,7 +76,7 @@ CREATE TABLE books (
 ### 5. Update your database connection
 In `app.py`, update this line with your own PostgreSQL username and password:
 ```python
-app.config['SQLALCHEMY_DATABASE_URI'] = 'postgresql://postgres:YOUR_PASSWORD@localhost:5432/library_db'
+app.config['SQLALCHEMY_DATABASE_URI'] = 'postgresql://postgres:YOUR_PASSWORD@localhost:5432/library2_db'
 ```
 
 ### 6. Run the application
