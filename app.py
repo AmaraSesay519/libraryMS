@@ -1,11 +1,12 @@
+import os
+from dotenv import load_dotenv
 from flask import Flask, request, jsonify, render_template
 from flask_sqlalchemy import SQLAlchemy
 
-app = Flask(__name__)
+load_dotenv()
 
-# Connect to your PostgreSQL database
-# Format: postgresql://username:password@localhost:5432/database_name
-app.config['SQLALCHEMY_DATABASE_URI'] = 'postgresql://postgres:AMARA10519@localhost:5432/library2_db'
+app = Flask(__name__)
+app.config['SQLALCHEMY_DATABASE_URI'] = os.getenv('DATABASE_URL')
 db = SQLAlchemy(app)
 
 @app.route('/')
@@ -78,4 +79,4 @@ def delete_book(id):
     return jsonify({"message": "Book deleted successfully"}) 
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run() 
